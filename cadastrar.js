@@ -1,4 +1,4 @@
-const urlBackend = "https://projetomusica22tiafront.vercel.app";
+const urlBackend = "https://projeto-musica-22-ta.vercel.app";
 
 const inputTitulo = document.getElementById("titulo");
 const inputArtista = document.getElementById("artista");
